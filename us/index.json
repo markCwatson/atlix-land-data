@@ -1,0 +1,876 @@
+{
+ "version": 1,
+ "generated": "2026-12-08T01:18:17Z",
+ "layer": "public_land",
+ "attribution": "USGS Gap Analysis Project, PAD-US 4.1 (public domain)",
+ "source": "https://data.source.coop/cboettig/padus/padus-4-1/fee.parquet",
+ "regions": [
+  {
+   "id": "us-AL",
+   "name": "Alabama",
+   "country": "US",
+   "file": "us-AL.pmtiles",
+   "bytes": 2553656,
+   "sha256": "8a99e740b78a02180461875477c0475aa19e75818b7f2bec3d24e695376bfe76",
+   "features": 1573,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -88.43124,
+    30.19639,
+    -84.88853,
+    35.00788
+   ]
+  },
+  {
+   "id": "us-AK",
+   "name": "Alaska",
+   "country": "US",
+   "file": "us-AK.pmtiles",
+   "bytes": 45151278,
+   "sha256": "49b922b9383a56bc9572d10290c250c6440cfc3a6409099104956417f39a1222",
+   "features": 798,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -179.15008,
+    51.20992,
+    179.77513,
+    71.33607
+   ]
+  },
+  {
+   "id": "us-AZ",
+   "name": "Arizona",
+   "country": "US",
+   "file": "us-AZ.pmtiles",
+   "bytes": 4086164,
+   "sha256": "4c17691afcc7214daa5d9daf554fde8060419d1e3d78d916b13916d16930058a",
+   "features": 2230,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -114.79535,
+    31.33235,
+    -109.04574,
+    37.00162
+   ]
+  },
+  {
+   "id": "us-AR",
+   "name": "Arkansas",
+   "country": "US",
+   "file": "us-AR.pmtiles",
+   "bytes": 1500039,
+   "sha256": "686d633f45034e0ff97d4226ab8d8386c24d9ed229ec8fea616b65ca38d6cd73",
+   "features": 951,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -94.55085,
+    33.00698,
+    -89.77384,
+    36.49917
+   ]
+  },
+  {
+   "id": "us-CA",
+   "name": "California",
+   "country": "US",
+   "file": "us-CA.pmtiles",
+   "bytes": 12184253,
+   "sha256": "4cdb7020702f11a6e221291fbf2b8d4d50c8a7d86259a4a39dae9996311ad3d0",
+   "features": 17768,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -124.3986,
+    32.53441,
+    -114.13147,
+    42.0095
+   ]
+  },
+  {
+   "id": "us-CO",
+   "name": "Colorado",
+   "country": "US",
+   "file": "us-CO.pmtiles",
+   "bytes": 6623156,
+   "sha256": "4407f829e3af3424bfd71080c82244b60093130a54bf26d4775bde82e0fbcf29",
+   "features": 6749,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -109.0602,
+    36.99246,
+    -102.04175,
+    41.00344
+   ]
+  },
+  {
+   "id": "us-CT",
+   "name": "Connecticut",
+   "country": "US",
+   "file": "us-CT.pmtiles",
+   "bytes": 2920548,
+   "sha256": "078914057d0c09cea16e676ce3f14e73665ec395b41bc125e33c783cea5a1afe",
+   "features": 12719,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -73.7175,
+    40.9807,
+    -71.78746,
+    42.05051
+   ]
+  },
+  {
+   "id": "us-DE",
+   "name": "Delaware",
+   "country": "US",
+   "file": "us-DE.pmtiles",
+   "bytes": 1090836,
+   "sha256": "af0d23d7fdefd7e8ddcbfc388f28b466810be1feb0295ecec13854684f22d494",
+   "features": 2634,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -75.789,
+    38.4512,
+    -75.04843,
+    39.83951
+   ]
+  },
+  {
+   "id": "us-DC",
+   "name": "District of Columbia",
+   "country": "US",
+   "file": "us-DC.pmtiles",
+   "bytes": 134270,
+   "sha256": "e18b1e19900500dbf30c6c5acb32f9de811a1e81730c5e56ba20dcbf5ebe644f",
+   "features": 309,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -77.11933,
+    38.80166,
+    -76.91064,
+    38.99527
+   ]
+  },
+  {
+   "id": "us-FL",
+   "name": "Florida",
+   "country": "US",
+   "file": "us-FL.pmtiles",
+   "bytes": 5579170,
+   "sha256": "f67b0705a4ad3e64ff59acea96b8168c4dd2feb699f64223ee80209ac4282e9f",
+   "features": 8115,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -87.63226,
+    24.29999,
+    -80.03112,
+    30.99925
+   ]
+  },
+  {
+   "id": "us-GA",
+   "name": "Georgia",
+   "country": "US",
+   "file": "us-GA.pmtiles",
+   "bytes": 2487719,
+   "sha256": "3f9b4424f9a7d7b7b86d9df5b11c92eb062fb407315daffbee16bbee587de9f0",
+   "features": 3904,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -85.54894,
+    30.35967,
+    -80.83947,
+    35.0013
+   ]
+  },
+  {
+   "id": "us-HI",
+   "name": "Hawaii",
+   "country": "US",
+   "file": "us-HI.pmtiles",
+   "bytes": 1669111,
+   "sha256": "1877c818387428668f50f62077b9126eda7f250675273a67e040656a149dce39",
+   "features": 869,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -180.0,
+    18.91223,
+    180.0,
+    31.79787
+   ]
+  },
+  {
+   "id": "us-ID",
+   "name": "Idaho",
+   "country": "US",
+   "file": "us-ID.pmtiles",
+   "bytes": 5004450,
+   "sha256": "7dc6d97eb8334693dd6efabfcf68de1ff3ec25d9ca2029d759d4bd622294a2ce",
+   "features": 1596,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -117.24181,
+    41.98818,
+    -111.04352,
+    49.00084
+   ]
+  },
+  {
+   "id": "us-IL",
+   "name": "Illinois",
+   "country": "US",
+   "file": "us-IL.pmtiles",
+   "bytes": 3285447,
+   "sha256": "6c29f99ce3891e88efbbdcfcc18dd1f7def49edcfe7477ba5f974c707b7e9460",
+   "features": 9992,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -91.50823,
+    36.98318,
+    -87.52444,
+    42.5082
+   ]
+  },
+  {
+   "id": "us-IN",
+   "name": "Indiana",
+   "country": "US",
+   "file": "us-IN.pmtiles",
+   "bytes": 1412210,
+   "sha256": "a8d89b548a25530be4b248c48060d162714c4435838ec600b2a83a659de51686",
+   "features": 2954,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -88.07232,
+    37.77295,
+    -84.80413,
+    41.76046
+   ]
+  },
+  {
+   "id": "us-IA",
+   "name": "Iowa",
+   "country": "US",
+   "file": "us-IA.pmtiles",
+   "bytes": 2600133,
+   "sha256": "92e559b287d265b8dab8c619858838b025271392a668fce5f74ffa863d5bd70b",
+   "features": 4815,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -96.63586,
+    40.37832,
+    -90.14436,
+    43.50101
+   ]
+  },
+  {
+   "id": "us-KS",
+   "name": "Kansas",
+   "country": "US",
+   "file": "us-KS.pmtiles",
+   "bytes": 808014,
+   "sha256": "b9b9cceff23206b74de24085b453112844e128185d492a5e8d5c1efd7d601c82",
+   "features": 1574,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -102.05042,
+    36.99307,
+    -94.60799,
+    39.95439
+   ]
+  },
+  {
+   "id": "us-KY",
+   "name": "Kentucky",
+   "country": "US",
+   "file": "us-KY.pmtiles",
+   "bytes": 2794626,
+   "sha256": "986e55005d16b4adc70039f11704afca15d293c83f9ef68aafc5cef4b2660394",
+   "features": 1946,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -89.34936,
+    36.49726,
+    -82.23056,
+    39.1307
+   ]
+  },
+  {
+   "id": "us-LA",
+   "name": "Louisiana",
+   "country": "US",
+   "file": "us-LA.pmtiles",
+   "bytes": 1540809,
+   "sha256": "f61410b517a4030d559950c380dbcbd9d8653eb7c8c1412ca6a968199717f50d",
+   "features": 1426,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -94.0429,
+    28.92985,
+    -88.81644,
+    33.01864
+   ]
+  },
+  {
+   "id": "us-ME",
+   "name": "Maine",
+   "country": "US",
+   "file": "us-ME.pmtiles",
+   "bytes": 3611897,
+   "sha256": "da71966f21772d26cea3627351634936899dfe93961d14778045095428c0faae",
+   "features": 5024,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -71.04937,
+    43.00121,
+    -66.94539,
+    47.33554
+   ]
+  },
+  {
+   "id": "us-MD",
+   "name": "Maryland",
+   "country": "US",
+   "file": "us-MD.pmtiles",
+   "bytes": 2276503,
+   "sha256": "ebf24f845bd4a4712f058f09a3a6205e5da734c16ab34409707e9222d0196b50",
+   "features": 3739,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -79.48283,
+    37.88975,
+    -75.04977,
+    39.723
+   ]
+  },
+  {
+   "id": "us-MA",
+   "name": "Massachusetts",
+   "country": "US",
+   "file": "us-MA.pmtiles",
+   "bytes": 6268728,
+   "sha256": "3df8be977564b5b4c50d51874e1a46676a58938ff16aa4f3dc88d29577db8c9f",
+   "features": 23622,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -73.50821,
+    41.23936,
+    -69.9283,
+    42.88641
+   ]
+  },
+  {
+   "id": "us-MI",
+   "name": "Michigan",
+   "country": "US",
+   "file": "us-MI.pmtiles",
+   "bytes": 3958370,
+   "sha256": "899c1948f2063813fbf062d045904b9fd54d4df3da87d25e99b7f414ba56f3ba",
+   "features": 6433,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -90.41838,
+    41.71619,
+    -82.41853,
+    48.26366
+   ]
+  },
+  {
+   "id": "us-MN",
+   "name": "Minnesota",
+   "country": "US",
+   "file": "us-MN.pmtiles",
+   "bytes": 6789321,
+   "sha256": "283dd68cc30e72b95ab3b61464edd5c765701b3588d1ec0b1342b0c8b4942122",
+   "features": 7658,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -97.16285,
+    43.4995,
+    -89.49179,
+    49.37103
+   ]
+  },
+  {
+   "id": "us-MS",
+   "name": "Mississippi",
+   "country": "US",
+   "file": "us-MS.pmtiles",
+   "bytes": 1393859,
+   "sha256": "92a57cdcff3ad1c4bbe7f97786af0712c28086be0c56cf897d8b23ea381b04ef",
+   "features": 654,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -91.63043,
+    30.17426,
+    -88.09789,
+    34.99558
+   ]
+  },
+  {
+   "id": "us-MO",
+   "name": "Missouri",
+   "country": "US",
+   "file": "us-MO.pmtiles",
+   "bytes": 2321800,
+   "sha256": "fa53775fed068cc7c3c6789ebe7711476fedd513233345a41289bfbb29a95834",
+   "features": 3652,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -95.67769,
+    35.99782,
+    -89.11446,
+    40.59542
+   ]
+  },
+  {
+   "id": "us-MT",
+   "name": "Montana",
+   "country": "US",
+   "file": "us-MT.pmtiles",
+   "bytes": 8128008,
+   "sha256": "29c8ab58c54a987ec3c8f4ff18cf86bd125fcaf2c6b252c981995d92bce8b176",
+   "features": 1333,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -116.04915,
+    44.35792,
+    -104.03969,
+    49.00109
+   ]
+  },
+  {
+   "id": "us-NE",
+   "name": "Nebraska",
+   "country": "US",
+   "file": "us-NE.pmtiles",
+   "bytes": 1081741,
+   "sha256": "1cd8a350d544a5498a1a5718dd42616a5e144439bd995d0c7567e56b0509e67f",
+   "features": 1838,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -104.05315,
+    40.00071,
+    -95.46353,
+    43.00138
+   ]
+  },
+  {
+   "id": "us-NV",
+   "name": "Nevada",
+   "country": "US",
+   "file": "us-NV.pmtiles",
+   "bytes": 3678347,
+   "sha256": "b6b3c2ff5b72c7eedee191c734d88742229b2f98e4128fd2e06032945381bd8d",
+   "features": 1722,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -120.00648,
+    35.03595,
+    -114.03946,
+    42.00184
+   ]
+  },
+  {
+   "id": "us-NH",
+   "name": "New Hampshire",
+   "country": "US",
+   "file": "us-NH.pmtiles",
+   "bytes": 2096014,
+   "sha256": "55efd6c82c097a90d485d9a40a609e8d4f8f7081ed1fbcae9d664681f4d90cdb",
+   "features": 5054,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -72.55368,
+    42.69761,
+    -70.62229,
+    45.25361
+   ]
+  },
+  {
+   "id": "us-NJ",
+   "name": "New Jersey",
+   "country": "US",
+   "file": "us-NJ.pmtiles",
+   "bytes": 6440697,
+   "sha256": "c68e5eb149cc49849c83e8c04fdb4469a8bbdd92ff5b983d4b1e5070f4f4211c",
+   "features": 15459,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -75.55732,
+    38.92466,
+    -73.90245,
+    41.35045
+   ]
+  },
+  {
+   "id": "us-NM",
+   "name": "New Mexico",
+   "country": "US",
+   "file": "us-NM.pmtiles",
+   "bytes": 4844598,
+   "sha256": "f2a8e8ecb10a10a50cd0e6bfb95663a1ba4f4e04b3885e2bac0039dd73999d28",
+   "features": 1309,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -109.05043,
+    31.33234,
+    -103.00215,
+    37.00023
+   ]
+  },
+  {
+   "id": "us-NY",
+   "name": "New York",
+   "country": "US",
+   "file": "us-NY.pmtiles",
+   "bytes": 6784438,
+   "sha256": "8481762139dce27770f6937698b42612a910ceaa4a39604465a87d138aaf56be",
+   "features": 11904,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -79.74178,
+    40.4945,
+    -71.83726,
+    45.01301
+   ]
+  },
+  {
+   "id": "us-NC",
+   "name": "North Carolina",
+   "country": "US",
+   "file": "us-NC.pmtiles",
+   "bytes": 6323311,
+   "sha256": "8223fbed4c2fe157dfa5177afa9a66253d4bfa49c0208a829afccd580e5dd84d",
+   "features": 5240,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -84.29696,
+    33.84199,
+    -75.46009,
+    36.58813
+   ]
+  },
+  {
+   "id": "us-ND",
+   "name": "North Dakota",
+   "country": "US",
+   "file": "us-ND.pmtiles",
+   "bytes": 2299420,
+   "sha256": "bae3ee75a6d7a8e0414467dc96d5fbee703fe20e1ee0bfd395577021f91ee23a",
+   "features": 757,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -104.04894,
+    45.93572,
+    -96.59499,
+    49.0002
+   ]
+  },
+  {
+   "id": "us-OH",
+   "name": "Ohio",
+   "country": "US",
+   "file": "us-OH.pmtiles",
+   "bytes": 2815279,
+   "sha256": "02e76c048f2e616b18b6443da4a5d54109d2343bf91d3ada65784b10e3fcf7b2",
+   "features": 6611,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -84.82013,
+    38.40574,
+    -80.51905,
+    41.97725
+   ]
+  },
+  {
+   "id": "us-OK",
+   "name": "Oklahoma",
+   "country": "US",
+   "file": "us-OK.pmtiles",
+   "bytes": 1906632,
+   "sha256": "fc60894ccfd758567b44be135ff553c214f1301da6b57f8d78b272b2366034c5",
+   "features": 1535,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -103.00235,
+    33.64883,
+    -94.43391,
+    37.00112
+   ]
+  },
+  {
+   "id": "us-OR",
+   "name": "Oregon",
+   "country": "US",
+   "file": "us-OR.pmtiles",
+   "bytes": 5599800,
+   "sha256": "1505729e3e32c96418e4b1ccbaff18a3f6f7ec396bb41c454eee7844c0146cc4",
+   "features": 4204,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -124.63647,
+    41.99208,
+    -116.46326,
+    46.26391
+   ]
+  },
+  {
+   "id": "us-PA",
+   "name": "Pennsylvania",
+   "country": "US",
+   "file": "us-PA.pmtiles",
+   "bytes": 6735846,
+   "sha256": "ce5a6860e896bee7bf146c4c2b6685b98d999bedf4a00741a93f66b487809b5b",
+   "features": 13835,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -80.51949,
+    39.71987,
+    -74.69425,
+    42.26325
+   ]
+  },
+  {
+   "id": "us-RI",
+   "name": "Rhode Island",
+   "country": "US",
+   "file": "us-RI.pmtiles",
+   "bytes": 726395,
+   "sha256": "c4b9c9475b01e1698ec4c6caf2a2b8e212acdafb4a1b6b27f21b33e2bd58b73d",
+   "features": 2500,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -71.89258,
+    41.14622,
+    -71.12048,
+    42.01868
+   ]
+  },
+  {
+   "id": "us-SC",
+   "name": "South Carolina",
+   "country": "US",
+   "file": "us-SC.pmtiles",
+   "bytes": 2115038,
+   "sha256": "40a6c6e03dcd87ecd1c742378d2daa7e3fd40907c73537b2e242650727a25c18",
+   "features": 2999,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -83.33999,
+    32.05096,
+    -78.5878,
+    35.20006
+   ]
+  },
+  {
+   "id": "us-SD",
+   "name": "South Dakota",
+   "country": "US",
+   "file": "us-SD.pmtiles",
+   "bytes": 2472785,
+   "sha256": "71adc48aeb8e847fdfbb90393cdf5c7011ac8066388ddd6dc7bfd778ce463c74",
+   "features": 1298,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -104.05768,
+    42.51439,
+    -96.45038,
+    45.94531
+   ]
+  },
+  {
+   "id": "us-TN",
+   "name": "Tennessee",
+   "country": "US",
+   "file": "us-TN.pmtiles",
+   "bytes": 2671848,
+   "sha256": "991fde708936ff83602be29344e30d81fe913548f301dbf6736ad50a448a382e",
+   "features": 2102,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -90.17646,
+    34.98304,
+    -81.65354,
+    36.67812
+   ]
+  },
+  {
+   "id": "us-TX",
+   "name": "Texas",
+   "country": "US",
+   "file": "us-TX.pmtiles",
+   "bytes": 5078915,
+   "sha256": "dda1e865742fd431c9367b7b8151de5599d17e076fcf3c50c7a7c2671c1129a4",
+   "features": 10998,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -106.63029,
+    25.83978,
+    -93.5766,
+    36.50048
+   ]
+  },
+  {
+   "id": "us-UT",
+   "name": "Utah",
+   "country": "US",
+   "file": "us-UT.pmtiles",
+   "bytes": 4754221,
+   "sha256": "223993d7cdb26a8da7196cfa385a6a2bf2ae34d5f8165eea2601bc92107dab31",
+   "features": 6458,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -114.05289,
+    36.99998,
+    -109.04157,
+    42.0017
+   ]
+  },
+  {
+   "id": "us-VT",
+   "name": "Vermont",
+   "country": "US",
+   "file": "us-VT.pmtiles",
+   "bytes": 1183985,
+   "sha256": "2e0c14d46b17f8bf10a5a2a3904552e1f0b5c0924b48a63738701a9dae0f73d8",
+   "features": 2058,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -73.42226,
+    42.72764,
+    -71.46505,
+    45.01537
+   ]
+  },
+  {
+   "id": "us-VA",
+   "name": "Virginia",
+   "country": "US",
+   "file": "us-VA.pmtiles",
+   "bytes": 3363844,
+   "sha256": "ab5b031033187192cb9e8975c4878171ee7e976ef43ee13619272149b8df71c1",
+   "features": 6093,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -83.67539,
+    36.54105,
+    -75.23175,
+    39.46601
+   ]
+  },
+  {
+   "id": "us-WA",
+   "name": "Washington",
+   "country": "US",
+   "file": "us-WA.pmtiles",
+   "bytes": 6014447,
+   "sha256": "95edf23eec25439c6a869f25b4f183bd3bbe766402f9e988d2e5a4a2d28c58cb",
+   "features": 6050,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -124.78487,
+    45.54825,
+    -116.91771,
+    49.00226
+   ]
+  },
+  {
+   "id": "us-WV",
+   "name": "West Virginia",
+   "country": "US",
+   "file": "us-WV.pmtiles",
+   "bytes": 1221311,
+   "sha256": "9c76b55d9c3dc7dd2e10e97d2e7b12ca8fb9dc45c061d23305bd0d36909df554",
+   "features": 1351,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -82.5955,
+    37.24864,
+    -77.71989,
+    40.62036
+   ]
+  },
+  {
+   "id": "us-WI",
+   "name": "Wisconsin",
+   "country": "US",
+   "file": "us-WI.pmtiles",
+   "bytes": 4687310,
+   "sha256": "c1d37b3dde7d1990d18619052dc13256df685cb421ce5902a20ccd8ee8d61474",
+   "features": 5664,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -92.88856,
+    42.49244,
+    -86.76397,
+    47.08085
+   ]
+  },
+  {
+   "id": "us-WY",
+   "name": "Wyoming",
+   "country": "US",
+   "file": "us-WY.pmtiles",
+   "bytes": 7407401,
+   "sha256": "8689635a5979f0e785fb6ca72504cc5c01b0c2f4680e2dd7ad26aa2ad1ab9afc",
+   "features": 19761,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -111.05456,
+    40.99478,
+    -104.05269,
+    45.0058
+   ]
+  }
+ ]
+}
