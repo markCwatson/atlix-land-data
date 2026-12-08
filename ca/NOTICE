@@ -1,0 +1,38 @@
+Sources and licences for the ca/ packs
+
+These packs are derived from the open government data below. The data was
+simplified and recategorised for display; it is not an official record of
+land tenure and the providers do not endorse this app.
+
+Canadian Protected and Conserved Areas Database (CPCAD), Environment and
+Climate Change Canada. Used for every province and territory.
+  Contains information licensed under the Open Government Licence – Canada.
+  https://open.canada.ca/en/open-government-licence-canada
+
+Crown Land, Nova Scotia Department of Natural Resources and Renewables (ca-NS).
+  Contains information licensed under the Open Government Licence – Nova Scotia.
+  https://novascotia.ca/opendata/licence.asp
+
+Crown Lands, New Brunswick Department of Natural Resources and Energy
+Development (ca-NB).
+  Contains information licensed under the Open Government Licence – New Brunswick.
+  https://www.gnb.ca/en/campaign/geonb/open-government-license.html
+
+Crown Land – MNR Unpatented Land, Ontario Ministry of Natural Resources, via
+Land Information Ontario (ca-ON1, ca-ON2, ca-ON3).
+  Contains information licensed under the Open Government Licence – Ontario.
+  https://www.ontario.ca/page/open-government-licence-ontario
+
+ParcelMap BC Parcel Fabric, Crown Provincial and Untitled Provincial parcels,
+LTSA / Province of British Columbia (ca-BC1, ca-BC2, ca-BC3).
+  Contains information licensed under the Open Government Licence – British Columbia.
+  https://www2.gov.bc.ca/gov/content/data/policy-standards/open-data/open-government-licence-bc
+
+Wildlife Habitat Protection Act lands, Saskatchewan Ministry of Environment
+(ca-SK).
+  Contains information licensed under the Government of Saskatchewan Standard
+  Unrestricted Use Data Licence (Version 2.0).
+  https://gisappl.saskatchewan.ca/Html5Ext/Resources/GOS_Standard_Unrestricted_Use_Data_Licence_v2.0.pdf
+
+The other provinces and territories (AB, MB, NL, NT, NU, PE, QC, YT) use
+CPCAD only for now.

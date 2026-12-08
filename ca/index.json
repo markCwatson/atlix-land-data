@@ -1,0 +1,350 @@
+{
+ "version": 1,
+ "generated": "2026-12-08T01:56:18Z",
+ "layer": "public_land",
+ "attribution": "CPCAD (OGL-Canada); provincial Crown land under open government licences, see NOTICE",
+ "regions": [
+  {
+   "id": "ca-AB",
+   "name": "Alberta",
+   "country": "CA",
+   "province": "AB",
+   "file": "ca-AB.pmtiles",
+   "bytes": 2477465,
+   "sha256": "5490e0f7c745fc7c6f713b429a6fe84f3932fd5cb12243d6c700fcdc8204f4ab",
+   "features": 1506,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -120.00132,
+    48.9975,
+    -110.00496,
+    59.99964
+   ]
+  },
+  {
+   "id": "ca-BC1",
+   "name": "British Columbia",
+   "country": "CA",
+   "province": "BC",
+   "file": "ca-BC1.pmtiles",
+   "bytes": 16739003,
+   "sha256": "1d23ff8e0bf79eda9134d6383545136071afc0b144e2cdc7afe1177c8ab806ef",
+   "features": 157937,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -139.06132,
+    48.63002,
+    -124.77344,
+    60.00118
+   ],
+   "cover": [
+    -180.0,
+    -90.0,
+    -124.77343974964188,
+    90.0
+   ]
+  },
+  {
+   "id": "ca-BC2",
+   "name": "British Columbia",
+   "country": "CA",
+   "province": "BC",
+   "file": "ca-BC2.pmtiles",
+   "bytes": 13376698,
+   "sha256": "adc9a3c4de6fe105faa67ec3b32f1f6f6ce153fa75e567907f2c9d80a5d34a07",
+   "features": 157937,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -124.77344,
+    48.29686,
+    -121.88198,
+    60.00026
+   ],
+   "cover": [
+    -124.77343974964188,
+    -90.0,
+    -121.88197747232576,
+    90.0
+   ]
+  },
+  {
+   "id": "ca-BC3",
+   "name": "British Columbia",
+   "country": "CA",
+   "province": "BC",
+   "file": "ca-BC3.pmtiles",
+   "bytes": 15409780,
+   "sha256": "ea6696e3a019c661e23b465bdeafafcc7d873aaf480b695bb2fa563d8783258f",
+   "features": 157937,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -121.88198,
+    48.99782,
+    -114.05341,
+    59.84484
+   ],
+   "cover": [
+    -121.88197747232576,
+    -90.0,
+    180.0,
+    90.0
+   ]
+  },
+  {
+   "id": "ca-MB",
+   "name": "Manitoba",
+   "country": "CA",
+   "province": "MB",
+   "file": "ca-MB.pmtiles",
+   "bytes": 1613268,
+   "sha256": "3d2e2e90d58f511077cdc68811df31dc93f218a997be414afd8c16f4333f9101",
+   "features": 1083,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -102.00783,
+    48.99928,
+    -89.97682,
+    59.99947
+   ]
+  },
+  {
+   "id": "ca-NB",
+   "name": "New Brunswick",
+   "country": "CA",
+   "province": "NB",
+   "file": "ca-NB.pmtiles",
+   "bytes": 6015353,
+   "sha256": "8d7cee9c08ad96ef03654cba181c3ecddc0fd54d953bdbda5b733297b20601ab",
+   "features": 11459,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -68.98974,
+    44.49972,
+    -63.7847,
+    48.04545
+   ]
+  },
+  {
+   "id": "ca-NL",
+   "name": "Newfoundland and Labrador",
+   "country": "CA",
+   "province": "NL",
+   "file": "ca-NL.pmtiles",
+   "bytes": 681142,
+   "sha256": "4ea06fe3055781bca74bfb1998baf3613bf9e9445e1a0c3de911e1d4afafcb3d",
+   "features": 150,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -67.0467,
+    46.62465,
+    -52.68001,
+    60.38177
+   ]
+  },
+  {
+   "id": "ca-NS",
+   "name": "Nova Scotia",
+   "country": "CA",
+   "province": "NS",
+   "file": "ca-NS.pmtiles",
+   "bytes": 7122106,
+   "sha256": "bb75814f6c5467489a60c8a8effaf8127a1606877012130c106d0497a90874fa",
+   "features": 21379,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -66.3949,
+    41.7462,
+    -56.21633,
+    47.22509
+   ]
+  },
+  {
+   "id": "ca-NT",
+   "name": "Northwest Territories",
+   "country": "CA",
+   "province": "NT",
+   "file": "ca-NT.pmtiles",
+   "bytes": 3377438,
+   "sha256": "d753942dd0b94f88861d079a5f19760819c8dd2627a84e2f79c71ca36d6431a8",
+   "features": 77,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -136.44835,
+    59.99818,
+    -102.00057,
+    74.48234
+   ]
+  },
+  {
+   "id": "ca-NU",
+   "name": "Nunavut",
+   "country": "CA",
+   "province": "NU",
+   "file": "ca-NU.pmtiles",
+   "bytes": 4815560,
+   "sha256": "d5401530614bdbc2c74359921d80d6f35bebfde28478a745f6186b005dc37951",
+   "features": 32,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -115.42354,
+    52.66706,
+    -61.59409,
+    83.1355
+   ]
+  },
+  {
+   "id": "ca-ON1",
+   "name": "Ontario",
+   "country": "CA",
+   "province": "ON",
+   "file": "ca-ON1.pmtiles",
+   "bytes": 15625160,
+   "sha256": "509e1d4b62e8b3e70c1135289bc370b62334a1d47a980842620b812d6946d173",
+   "features": 65684,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -95.15433,
+    41.67657,
+    -82.62491,
+    56.85937
+   ],
+   "cover": [
+    -180.0,
+    -90.0,
+    -82.62491803100684,
+    90.0
+   ]
+  },
+  {
+   "id": "ca-ON2",
+   "name": "Ontario",
+   "country": "CA",
+   "province": "ON",
+   "file": "ca-ON2.pmtiles",
+   "bytes": 7766489,
+   "sha256": "f875e7419e3007991b9b0190d797961fc6acc2f8ea764030bb94bb27099a6d0c",
+   "features": 65684,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -82.62491,
+    41.67676,
+    -80.04812,
+    55.15922
+   ],
+   "cover": [
+    -82.62491803100684,
+    -90.0,
+    -80.04812659880214,
+    90.0
+   ]
+  },
+  {
+   "id": "ca-ON3",
+   "name": "Ontario",
+   "country": "CA",
+   "province": "ON",
+   "file": "ca-ON3.pmtiles",
+   "bytes": 8914433,
+   "sha256": "4e12751218046b58ab6d1437887015d9657ba40ad339870004a49119bee75a02",
+   "features": 65684,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -80.04812,
+    42.40581,
+    -74.37772,
+    51.46628
+   ],
+   "cover": [
+    -80.04812659880214,
+    -90.0,
+    180.0,
+    90.0
+   ]
+  },
+  {
+   "id": "ca-PE",
+   "name": "Prince Edward Island",
+   "country": "CA",
+   "province": "PE",
+   "file": "ca-PE.pmtiles",
+   "bytes": 286331,
+   "sha256": "a489479db6f7a814ee84eebea7286ead94138f967e87c41b61af065213fe8d80",
+   "features": 535,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -64.39419,
+    45.96083,
+    -61.99798,
+    47.01321
+   ]
+  },
+  {
+   "id": "ca-QC",
+   "name": "Quebec",
+   "country": "CA",
+   "province": "QC",
+   "file": "ca-QC.pmtiles",
+   "bytes": 13292026,
+   "sha256": "bf6d575f7afc92f1cefd7d72719739c72af27ea13433824f833da9b5953cc016",
+   "features": 4603,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -79.76253,
+    44.99826,
+    -57.10749,
+    62.55756
+   ]
+  },
+  {
+   "id": "ca-SK",
+   "name": "Saskatchewan",
+   "country": "CA",
+   "province": "SK",
+   "file": "ca-SK.pmtiles",
+   "bytes": 7598727,
+   "sha256": "da5710bb7c3db60bdb33df3e6587dad1fe8f9c96187d1ef9fbc65d74defcdbb9",
+   "features": 29724,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -110.00583,
+    48.99925,
+    -101.39263,
+    59.99979
+   ]
+  },
+  {
+   "id": "ca-YT",
+   "name": "Yukon",
+   "country": "CA",
+   "province": "YT",
+   "file": "ca-YT.pmtiles",
+   "bytes": 1340327,
+   "sha256": "436e5fd80530fbd283e85caef41552f611c28e8a433ac50bb61d0b6eaf048cfd",
+   "features": 30,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -141.00272,
+    59.99957,
+    -127.3792,
+    69.64769
+   ]
+  }
+ ]
+}
