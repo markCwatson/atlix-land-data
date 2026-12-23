@@ -12,10 +12,12 @@ The US data comes from the USGS Protected Areas Database of the United States
 (PAD-US 4.1, Fee layer), which is public domain.
 
 `ca/` has one file per province or territory (`ca-NS.pmtiles`, ...), except
-British Columbia and Ontario, which are split west to east into three files each
+British Columbia, Ontario and Quebec, which are split west to east into three files each
 so no single download is too big. Every province has the protected areas from
 CPCAD. Nova Scotia, New Brunswick, Ontario and BC also have provincial Crown land,
-and Saskatchewan has its Wildlife Habitat Protection Act lands.
+Saskatchewan has its Wildlife Habitat Protection Act lands, Manitoba has provincial
+forests and Crown wildlife areas (partial coverage), and Quebec has public land use
+plan zones (planning zones, not ownership).
 
 `index.json` at the top lists every pack in both folders.
 

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-08T01:56:18Z",
+ "generated": "2026-12-23T13:55:25Z",
  "layer": "public_land",
  "attribution": "CPCAD (OGL-Canada); provincial Crown land under open government licences, see NOTICE",
  "regions": [
@@ -100,15 +100,15 @@
    "country": "CA",
    "province": "MB",
    "file": "ca-MB.pmtiles",
-   "bytes": 1613268,
-   "sha256": "3d2e2e90d58f511077cdc68811df31dc93f218a997be414afd8c16f4333f9101",
-   "features": 1083,
+   "bytes": 2333351,
+   "sha256": "a958f66fafc3dab24d5eb7b1f90e0414f9e439044375fb81db436aaf4a314bde",
+   "features": 1326,
    "minzoom": 4,
    "maxzoom": 12,
    "bounds": [
     -102.00783,
-    48.99928,
-    -89.97682,
+    48.999,
+    -88.96892,
     59.99947
    ]
   },
@@ -293,21 +293,75 @@
    ]
   },
   {
-   "id": "ca-QC",
+   "id": "ca-QC1",
    "name": "Quebec",
    "country": "CA",
    "province": "QC",
-   "file": "ca-QC.pmtiles",
-   "bytes": 13292026,
-   "sha256": "bf6d575f7afc92f1cefd7d72719739c72af27ea13433824f833da9b5953cc016",
-   "features": 4603,
+   "file": "ca-QC1.pmtiles",
+   "bytes": 9997979,
+   "sha256": "abc5c7f5e1e2de238c3c7e7fc5192af2ecad742e89e74c18e66cbc98ab5f13c1",
+   "features": 12459,
    "minzoom": 4,
    "maxzoom": 12,
    "bounds": [
-    -79.76253,
-    44.99826,
-    -57.10749,
+    -79.76252,
+    45.37319,
+    -75.1717,
     62.55756
+   ],
+   "cover": [
+    -180.0,
+    -90.0,
+    -75.17170243439898,
+    90.0
+   ]
+  },
+  {
+   "id": "ca-QC2",
+   "name": "Quebec",
+   "country": "CA",
+   "province": "QC",
+   "file": "ca-QC2.pmtiles",
+   "bytes": 6728663,
+   "sha256": "7759cc8c00528de5d30ec58d50da2b735ea761c37937e950d462b83b8bf61c2d",
+   "features": 12459,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -75.1717,
+    44.99827,
+    -72.66731,
+    62.22669
+   ],
+   "cover": [
+    -75.17170243439898,
+    -90.0,
+    -72.66729982458561,
+    90.0
+   ]
+  },
+  {
+   "id": "ca-QC3",
+   "name": "Quebec",
+   "country": "CA",
+   "province": "QC",
+   "file": "ca-QC3.pmtiles",
+   "bytes": 18036174,
+   "sha256": "09fba95371ffa62e494902fb921efe6723e035852d9969c21b562448db5f13a4",
+   "features": 12459,
+   "minzoom": 4,
+   "maxzoom": 12,
+   "bounds": [
+    -72.66731,
+    45.00447,
+    -57.10749,
+    62.12988
+   ],
+   "cover": [
+    -72.66729982458561,
+    -90.0,
+    180.0,
+    90.0
    ]
   },
   {

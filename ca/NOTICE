@@ -34,5 +34,18 @@ Wildlife Habitat Protection Act lands, Saskatchewan Ministry of Environment
   Unrestricted Use Data Licence (Version 2.0).
   https://gisappl.saskatchewan.ca/Html5Ext/Resources/GOS_Standard_Unrestricted_Use_Data_Licence_v2.0.pdf
 
-The other provinces and territories (AB, MB, NL, NT, NU, PE, QC, YT) use
-CPCAD only for now.
+Public Land Use Plan (PATP) zones, Ministere des Ressources naturelles et des
+Forets, Quebec, via Donnees Quebec (ca-QC1, ca-QC2, ca-QC3). Shown as "Public Land
+Plan Zones". These are land use planning zones on Quebec public land, not an
+ownership survey. Zones designated private (Prive) are left out.
+  Licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
+  https://creativecommons.org/licenses/by/4.0/
+  Data modified for display (simplified, recategorised); (c) Gouvernement du Quebec.
+
+Provincial Forests, Wildlife Refuges (Crown land only) and Wildlife Management
+Areas, Manitoba Natural Resources (ca-MB). Partial coverage of Manitoba Crown land.
+  Contains information licensed under the Manitoba Open Data Licence.
+  https://www.gov.mb.ca/mli/open_data_licence.html
+
+The other provinces and territories (AB, NL, NT, NU, PE, YT) use CPCAD only for
+now.
